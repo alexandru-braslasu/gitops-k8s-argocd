@@ -1,0 +1,9 @@
+# ..... (partea de introducere creata la pornirea chart-ului)
+
+image: "alexbraslasu/cloud-courses-app:latest"
+
+proxy_pass: "http://cloud-courses-service:3000"
+
+url: "http://localhost"
+
+base_url: "/"
